@@ -1,0 +1,59 @@
+dataset,model_name,sample_id,actual,predicted,confidence,context
+Synthetic Churn,Logistic Regression,tabular-0,1,0,0.4238885970537549,"tenure_months=25.38, monthly_charges=186.63, support_tickets=8.67, contract_score=3.85"
+Synthetic Churn,Logistic Regression,tabular-2,1,0,0.14592935108645252,"tenure_months=34.3, monthly_charges=143.12, support_tickets=3.07, contract_score=0.53"
+Synthetic Churn,Logistic Regression,tabular-8,1,0,0.29372950125662817,"tenure_months=20.94, monthly_charges=120.05, support_tickets=8.93, contract_score=-0.69"
+Synthetic Churn,Logistic Regression,tabular-9,0,1,0.6112623349967247,"tenure_months=37.07, monthly_charges=197.27, support_tickets=11.54, contract_score=2.3"
+Synthetic Churn,Logistic Regression,tabular-13,1,0,0.06544765911406283,"tenure_months=15.88, monthly_charges=110.43, support_tickets=4.36, contract_score=2.28"
+Synthetic Churn,Logistic Regression,tabular-21,1,0,0.12434467589198415,"tenure_months=17.17, monthly_charges=142.21, support_tickets=0.67, contract_score=2.37"
+Synthetic Churn,Random Forest,tabular-2,1,0,0.32097574086828784,"tenure_months=34.3, monthly_charges=143.12, support_tickets=3.07, contract_score=0.53"
+Synthetic Churn,Random Forest,tabular-8,1,0,0.2494075059214964,"tenure_months=20.94, monthly_charges=120.05, support_tickets=8.93, contract_score=-0.69"
+Synthetic Churn,Random Forest,tabular-13,1,0,0.4355891438992071,"tenure_months=15.88, monthly_charges=110.43, support_tickets=4.36, contract_score=2.28"
+Synthetic Churn,Random Forest,tabular-19,0,1,0.519537726332151,"tenure_months=22.68, monthly_charges=31.49, support_tickets=5.24, contract_score=-3.99"
+Synthetic Churn,Random Forest,tabular-21,1,0,0.281366964097563,"tenure_months=17.17, monthly_charges=142.21, support_tickets=0.67, contract_score=2.37"
+Synthetic Churn,Random Forest,tabular-22,1,0,0.2646987145714751,"tenure_months=22.7, monthly_charges=122.04, support_tickets=9.08, contract_score=-0.73"
+Synthetic Churn,XGBoost,tabular-2,1,0,0.12090160697698593,"tenure_months=34.3, monthly_charges=143.12, support_tickets=3.07, contract_score=0.53"
+Synthetic Churn,XGBoost,tabular-8,1,0,0.46849241852760315,"tenure_months=20.94, monthly_charges=120.05, support_tickets=8.93, contract_score=-0.69"
+Synthetic Churn,XGBoost,tabular-13,1,0,0.3339552879333496,"tenure_months=15.88, monthly_charges=110.43, support_tickets=4.36, contract_score=2.28"
+Synthetic Churn,XGBoost,tabular-19,0,1,0.5184245109558105,"tenure_months=22.68, monthly_charges=31.49, support_tickets=5.24, contract_score=-3.99"
+Synthetic Churn,XGBoost,tabular-21,1,0,0.26966431736946106,"tenure_months=17.17, monthly_charges=142.21, support_tickets=0.67, contract_score=2.37"
+Synthetic Churn,XGBoost,tabular-22,1,0,0.20644870400428772,"tenure_months=22.7, monthly_charges=122.04, support_tickets=9.08, contract_score=-0.73"
+CIFAR-10 Subset,ResNet18,cifar-94,dog,deer,0.9853889693870205,High-confidence confusion on CIFAR sample index 94
+CIFAR-10 Subset,ResNet18,cifar-160,cat,frog,0.9779346237842577,High-confidence confusion on CIFAR sample index 160
+CIFAR-10 Subset,ResNet18,cifar-212,horse,airplane,0.9752320727137864,High-confidence confusion on CIFAR sample index 212
+CIFAR-10 Subset,ResNet18,cifar-251,ship,airplane,0.9415608704400026,High-confidence confusion on CIFAR sample index 251
+CIFAR-10 Subset,ResNet18,cifar-258,ship,frog,0.9026869631630452,High-confidence confusion on CIFAR sample index 258
+CIFAR-10 Subset,ResNet18,cifar-137,dog,cat,0.8767965827986174,High-confidence confusion on CIFAR sample index 137
+CIFAR-10 Subset,ResNet18,cifar-1,horse,deer,0.8681014425071528,High-confidence confusion on CIFAR sample index 1
+CIFAR-10 Subset,ResNet18,cifar-210,automobile,truck,0.7911102305205309,High-confidence confusion on CIFAR sample index 210
+CIFAR-10 Subset,MobileNetV3,cifar-137,dog,cat,0.9995285116587806,High-confidence confusion on CIFAR sample index 137
+CIFAR-10 Subset,MobileNetV3,cifar-104,airplane,ship,0.9964822087584172,High-confidence confusion on CIFAR sample index 104
+CIFAR-10 Subset,MobileNetV3,cifar-140,automobile,truck,0.9916374544940263,High-confidence confusion on CIFAR sample index 140
+CIFAR-10 Subset,MobileNetV3,cifar-231,dog,cat,0.9898388100555955,High-confidence confusion on CIFAR sample index 231
+CIFAR-10 Subset,MobileNetV3,cifar-94,dog,deer,0.9536929826757476,High-confidence confusion on CIFAR sample index 94
+CIFAR-10 Subset,MobileNetV3,cifar-225,dog,cat,0.948878101204687,High-confidence confusion on CIFAR sample index 225
+CIFAR-10 Subset,MobileNetV3,cifar-150,horse,dog,0.9178999119982328,High-confidence confusion on CIFAR sample index 150
+CIFAR-10 Subset,MobileNetV3,cifar-285,deer,frog,0.9133029498018012,High-confidence confusion on CIFAR sample index 285
+CIFAR-10 Subset,EfficientNet-B0,cifar-137,dog,cat,0.9976484462935876,High-confidence confusion on CIFAR sample index 137
+CIFAR-10 Subset,EfficientNet-B0,cifar-160,cat,frog,0.9941420808954221,High-confidence confusion on CIFAR sample index 160
+CIFAR-10 Subset,EfficientNet-B0,cifar-211,automobile,truck,0.9666460714158972,High-confidence confusion on CIFAR sample index 211
+CIFAR-10 Subset,EfficientNet-B0,cifar-225,dog,cat,0.9648960497579846,High-confidence confusion on CIFAR sample index 225
+CIFAR-10 Subset,EfficientNet-B0,cifar-193,deer,bird,0.9566475388518227,High-confidence confusion on CIFAR sample index 193
+CIFAR-10 Subset,EfficientNet-B0,cifar-258,ship,frog,0.9558430760384933,High-confidence confusion on CIFAR sample index 258
+CIFAR-10 Subset,EfficientNet-B0,cifar-150,horse,dog,0.9409723040503434,High-confidence confusion on CIFAR sample index 150
+CIFAR-10 Subset,EfficientNet-B0,cifar-8,airplane,ship,0.8054769493769218,High-confidence confusion on CIFAR sample index 8
+CIFAR-10 Subset,ConvNeXt-Tiny,cifar-145,ship,truck,0.9943453370788295,High-confidence confusion on CIFAR sample index 145
+CIFAR-10 Subset,ConvNeXt-Tiny,cifar-246,dog,cat,0.9935133840577678,High-confidence confusion on CIFAR sample index 246
+CIFAR-10 Subset,ConvNeXt-Tiny,cifar-75,cat,dog,0.969919949483486,High-confidence confusion on CIFAR sample index 75
+CIFAR-10 Subset,ConvNeXt-Tiny,cifar-285,deer,cat,0.9484468153489363,High-confidence confusion on CIFAR sample index 285
+CIFAR-10 Subset,ConvNeXt-Tiny,cifar-62,airplane,cat,0.9325824730930393,High-confidence confusion on CIFAR sample index 62
+CIFAR-10 Subset,ConvNeXt-Tiny,cifar-197,cat,deer,0.918802890636322,High-confidence confusion on CIFAR sample index 197
+CIFAR-10 Subset,ConvNeXt-Tiny,cifar-86,automobile,truck,0.915363533518517,High-confidence confusion on CIFAR sample index 86
+CIFAR-10 Subset,ConvNeXt-Tiny,cifar-212,horse,airplane,0.8983485126619571,High-confidence confusion on CIFAR sample index 212
+20 Newsgroups Binary,DistilBERT Encoder,text-12,sci.space,rec.sport.baseball,0.3933131438164742,empty sample txt-535fa30d7e
+20 Newsgroups Binary,DistilBERT Encoder,text-24,rec.sport.baseball,sci.space,0.5402009346703426,empty sample txt-1a6562590e
+20 Newsgroups Binary,DistilBERT Encoder,text-94,sci.space,rec.sport.baseball,0.480763743428775,empty sample txt-38b2d03f32
+20 Newsgroups Binary,DistilBERT Encoder,text-118,rec.sport.baseball,sci.space,0.597294150770217,empty sample txt-114bd151f8
+20 Newsgroups Binary,DistilBERT Encoder,text-144,rec.sport.baseball,sci.space,0.594413732635961,"ielding RF of all time, as far comparable you has"
+20 Newsgroups Binary,DistilBERT Encoder,text-152,sci.space,rec.sport.baseball,0.24445213603567323,"I certainly like this ""Option C""... It's much more like the original Phase B studies from the early 1970's. Good stuff!"
+20 Newsgroups Binary,DistilBERT Encoder,text-159,sci.space,rec.sport.baseball,0.4267495635147331,Didn't Fred Hoyle abandon the steady state theory?
+20 Newsgroups Binary,DistilBERT Encoder,text-178,rec.sport.baseball,sci.space,0.8403476654576884,"I think what Bob is describing here is a game which MAD magazine called 'Basebrawl'. I have no idea what issue, but it sure did cover the violence issue. paul"

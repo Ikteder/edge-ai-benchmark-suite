@@ -1,0 +1,9 @@
+dataset,modality,model_name,family,primary_metric,accuracy,f1,auroc,latency_ms,throughput_samples_s,memory_mb,model_size_mb,params_m,flops_g,energy_proxy,notes,composite_score,is_pareto
+Synthetic Churn,tabular,Logistic Regression,classical_ml,auroc,0.822,0.7535,0.8897,0.0606,16493.57,474.436,0.002,1.3e-05,,0.0288,,0.8217333333333333,True
+Synthetic Churn,tabular,XGBoost,classical_ml,auroc,0.928,0.9043,0.9818,0.1361,7348.185,492.401,0.402,0.007422,,0.067,,0.9380333333333333,True
+Synthetic Churn,tabular,Random Forest,classical_ml,auroc,0.914,0.8847,0.9778,3.1458,317.886,485.695,4.376,0.05377,,1.5279,,0.9255000000000001,False
+CIFAR-10 Subset,vision,MobileNetV3,vision_backbone,accuracy,0.86,0.8599,0.9871,18.8294,53.109,1429.852,16.911,4.202,0.215,26.9232,Frozen pretrained backbone with logistic regression probe.,0.9023333333333333,False
+CIFAR-10 Subset,vision,EfficientNet-B0,vision_backbone,accuracy,0.89,0.8908,0.9926,31.2519,31.998,1828.135,16.133,4.008,0.385,57.1326,Frozen pretrained backbone with logistic regression probe.,0.9244666666666667,False
+CIFAR-10 Subset,vision,ResNet18,vision_backbone,accuracy,0.84,0.8395,0.9869,39.1655,25.533,855.216,44.748,11.177,1.824,33.495,Frozen pretrained backbone with logistic regression probe.,0.8887999999999999,False
+CIFAR-10 Subset,vision,ConvNeXt-Tiny,vision_backbone,accuracy,0.94,0.9405,0.998,84.1274,11.887,2362.016,111.343,27.82,4.455,198.7102,Frozen pretrained backbone with logistic regression probe.,0.9594999999999999,True
+20 Newsgroups Binary,text,DistilBERT Encoder,lightweight_transformer,auroc,0.9375,0.9389,0.991,84.1531,11.883,2598.232,265.459,66.363,,218.6494,Frozen encoder with logistic regression head.,0.9558,False

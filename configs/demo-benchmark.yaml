@@ -1,0 +1,24 @@
+report_title: Edge AI Benchmark Suite for Accuracy-Efficiency Trade-offs
+output_dir: outputs/demo
+random_seed: 42
+tabular:
+  enabled: true
+  train_samples: 1400
+  test_samples: 500
+  class_sep: 1.2
+vision:
+  enabled: true
+  train_limit: 1200
+  test_limit: 300
+  batch_size: 32
+  image_size: 224
+text:
+  enabled: true
+  train_limit: 1200
+  test_limit: 400
+  max_length: 128
+benchmark:
+  repeats: 12
+  warmup: 2
+  batch_size: 16
+

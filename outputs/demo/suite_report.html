@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Edge AI Benchmark Suite for Accuracy-Efficiency Trade-offs</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f7f5ef; color: #1f2430; }
+    .hero { background: linear-gradient(135deg, #1d3557, #2a9d8f); color: white; padding: 28px; border-radius: 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; margin-top: 20px; }
+    .card { background: white; padding: 18px; border-radius: 14px; box-shadow: 0 8px 18px rgba(0,0,0,0.08); }
+    img { max-width: 100%; border-radius: 12px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+    th, td { border-bottom: 1px solid #e7e0d3; text-align: left; padding: 8px; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Edge AI Benchmark Suite for Accuracy-Efficiency Trade-offs</h1>
+    <p>Generated at 2026-04-10T22:36:01.109166+00:00</p>
+  </div>
+  <div class="grid">
+    
+    <div class="card">
+      <h3>Accuracy Latency Tradeoff</h3>
+      <img src="accuracy_latency_tradeoff.png" alt="Accuracy Latency Tradeoff" />
+    </div>
+    
+    <div class="card">
+      <h3>Energy Tradeoff</h3>
+      <img src="energy_tradeoff.png" alt="Energy Tradeoff" />
+    </div>
+    
+    <div class="card">
+      <h3>Latency Comparison</h3>
+      <img src="latency_comparison.png" alt="Latency Comparison" />
+    </div>
+    
+    <div class="card">
+      <h3>Memory Comparison</h3>
+      <img src="memory_comparison.png" alt="Memory Comparison" />
+    </div>
+    
+  </div>
+  <div class="card" style="margin-top: 20px;">
+    <h2>Benchmark Table</h2>
+    <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>dataset</th>
+      <th>modality</th>
+      <th>model_name</th>
+      <th>family</th>
+      <th>primary_metric</th>
+      <th>accuracy</th>
+      <th>f1</th>
+      <th>auroc</th>
+      <th>latency_ms</th>
+      <th>throughput_samples_s</th>
+      <th>memory_mb</th>
+      <th>model_size_mb</th>
+      <th>params_m</th>
+      <th>flops_g</th>
+      <th>energy_proxy</th>
+      <th>notes</th>
+      <th>composite_score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CIFAR-10 Subset</td>
+      <td>vision</td>
+      <td>ConvNeXt-Tiny</td>
+      <td>vision_backbone</td>
+      <td>accuracy</td>
+      <td>0.9400</td>
+      <td>0.9405</td>
+      <td>0.9980</td>
+      <td>84.1274</td>
+      <td>11.887</td>
+      <td>2362.016</td>
+      <td>111.343</td>
+      <td>27.820000</td>
+      <td>4.455</td>
+      <td>198.7102</td>
+      <td>Frozen pretrained backbone with logistic regression probe.</td>
+      <td>0.959500</td>
+    </tr>
+    <tr>
+      <td>20 Newsgroups Binary</td>
+      <td>text</td>
+      <td>DistilBERT Encoder</td>
+      <td>lightweight_transformer</td>
+      <td>auroc</td>
+      <td>0.9375</td>
+      <td>0.9389</td>
+      <td>0.9910</td>
+      <td>84.1531</td>
+      <td>11.883</td>
+      <td>2598.232</td>
+      <td>265.459</td>
+      <td>66.363000</td>
+      <td>NaN</td>
+      <td>218.6494</td>
+      <td>Frozen encoder with logistic regression head.</td>
+      <td>0.955800</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>tabular</td>
+      <td>XGBoost</td>
+      <td>classical_ml</td>
+      <td>auroc</td>
+      <td>0.9280</td>
+      <td>0.9043</td>
+      <td>0.9818</td>
+      <td>0.1361</td>
+      <td>7348.185</td>
+      <td>492.401</td>
+      <td>0.402</td>
+      <td>0.007422</td>
+      <td>NaN</td>
+      <td>0.0670</td>
+      <td></td>
+      <td>0.938033</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>tabular</td>
+      <td>Random Forest</td>
+      <td>classical_ml</td>
+      <td>auroc</td>
+      <td>0.9140</td>
+      <td>0.8847</td>
+      <td>0.9778</td>
+      <td>3.1458</td>
+      <td>317.886</td>
+      <td>485.695</td>
+      <td>4.376</td>
+      <td>0.053770</td>
+      <td>NaN</td>
+      <td>1.5279</td>
+      <td></td>
+      <td>0.925500</td>
+    </tr>
+    <tr>
+      <td>CIFAR-10 Subset</td>
+      <td>vision</td>
+      <td>EfficientNet-B0</td>
+      <td>vision_backbone</td>
+      <td>accuracy</td>
+      <td>0.8900</td>
+      <td>0.8908</td>
+      <td>0.9926</td>
+      <td>31.2519</td>
+      <td>31.998</td>
+      <td>1828.135</td>
+      <td>16.133</td>
+      <td>4.008000</td>
+      <td>0.385</td>
+      <td>57.1326</td>
+      <td>Frozen pretrained backbone with logistic regression probe.</td>
+      <td>0.924467</td>
+    </tr>
+    <tr>
+      <td>CIFAR-10 Subset</td>
+      <td>vision</td>
+      <td>MobileNetV3</td>
+      <td>vision_backbone</td>
+      <td>accuracy</td>
+      <td>0.8600</td>
+      <td>0.8599</td>
+      <td>0.9871</td>
+      <td>18.8294</td>
+      <td>53.109</td>
+      <td>1429.852</td>
+      <td>16.911</td>
+      <td>4.202000</td>
+      <td>0.215</td>
+      <td>26.9232</td>
+      <td>Frozen pretrained backbone with logistic regression probe.</td>
+      <td>0.902333</td>
+    </tr>
+    <tr>
+      <td>CIFAR-10 Subset</td>
+      <td>vision</td>
+      <td>ResNet18</td>
+      <td>vision_backbone</td>
+      <td>accuracy</td>
+      <td>0.8400</td>
+      <td>0.8395</td>
+      <td>0.9869</td>
+      <td>39.1655</td>
+      <td>25.533</td>
+      <td>855.216</td>
+      <td>44.748</td>
+      <td>11.177000</td>
+      <td>1.824</td>
+      <td>33.4950</td>
+      <td>Frozen pretrained backbone with logistic regression probe.</td>
+      <td>0.888800</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>tabular</td>
+      <td>Logistic Regression</td>
+      <td>classical_ml</td>
+      <td>auroc</td>
+      <td>0.8220</td>
+      <td>0.7535</td>
+      <td>0.8897</td>
+      <td>0.0606</td>
+      <td>16493.570</td>
+      <td>474.436</td>
+      <td>0.002</td>
+      <td>0.000013</td>
+      <td>NaN</td>
+      <td>0.0288</td>
+      <td></td>
+      <td>0.821733</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+  <div class="card" style="margin-top: 20px;">
+    <h2>Failure Cases</h2>
+    <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>dataset</th>
+      <th>model_name</th>
+      <th>sample_id</th>
+      <th>actual</th>
+      <th>predicted</th>
+      <th>confidence</th>
+      <th>context</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Logistic Regression</td>
+      <td>tabular-0</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.423889</td>
+      <td>tenure_months=25.38, monthly_charges=186.63, support_tickets=8.67, contract_score=3.85</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Logistic Regression</td>
+      <td>tabular-2</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.145929</td>
+      <td>tenure_months=34.3, monthly_charges=143.12, support_tickets=3.07, contract_score=0.53</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Logistic Regression</td>
+      <td>tabular-8</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.293730</td>
+      <td>tenure_months=20.94, monthly_charges=120.05, support_tickets=8.93, contract_score=-0.69</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Logistic Regression</td>
+      <td>tabular-9</td>
+      <td>0</td>
+      <td>1</td>
+      <td>0.611262</td>
+      <td>tenure_months=37.07, monthly_charges=197.27, support_tickets=11.54, contract_score=2.3</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Logistic Regression</td>
+      <td>tabular-13</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.065448</td>
+      <td>tenure_months=15.88, monthly_charges=110.43, support_tickets=4.36, contract_score=2.28</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Logistic Regression</td>
+      <td>tabular-21</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.124345</td>
+      <td>tenure_months=17.17, monthly_charges=142.21, support_tickets=0.67, contract_score=2.37</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Random Forest</td>
+      <td>tabular-2</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.320976</td>
+      <td>tenure_months=34.3, monthly_charges=143.12, support_tickets=3.07, contract_score=0.53</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Random Forest</td>
+      <td>tabular-8</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.249408</td>
+      <td>tenure_months=20.94, monthly_charges=120.05, support_tickets=8.93, contract_score=-0.69</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Random Forest</td>
+      <td>tabular-13</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.435589</td>
+      <td>tenure_months=15.88, monthly_charges=110.43, support_tickets=4.36, contract_score=2.28</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Random Forest</td>
+      <td>tabular-19</td>
+      <td>0</td>
+      <td>1</td>
+      <td>0.519538</td>
+      <td>tenure_months=22.68, monthly_charges=31.49, support_tickets=5.24, contract_score=-3.99</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Random Forest</td>
+      <td>tabular-21</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.281367</td>
+      <td>tenure_months=17.17, monthly_charges=142.21, support_tickets=0.67, contract_score=2.37</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>Random Forest</td>
+      <td>tabular-22</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.264699</td>
+      <td>tenure_months=22.7, monthly_charges=122.04, support_tickets=9.08, contract_score=-0.73</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>XGBoost</td>
+      <td>tabular-2</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.120902</td>
+      <td>tenure_months=34.3, monthly_charges=143.12, support_tickets=3.07, contract_score=0.53</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>XGBoost</td>
+      <td>tabular-8</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.468492</td>
+      <td>tenure_months=20.94, monthly_charges=120.05, support_tickets=8.93, contract_score=-0.69</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>XGBoost</td>
+      <td>tabular-13</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.333955</td>
+      <td>tenure_months=15.88, monthly_charges=110.43, support_tickets=4.36, contract_score=2.28</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>XGBoost</td>
+      <td>tabular-19</td>
+      <td>0</td>
+      <td>1</td>
+      <td>0.518425</td>
+      <td>tenure_months=22.68, monthly_charges=31.49, support_tickets=5.24, contract_score=-3.99</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>XGBoost</td>
+      <td>tabular-21</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.269664</td>
+      <td>tenure_months=17.17, monthly_charges=142.21, support_tickets=0.67, contract_score=2.37</td>
+    </tr>
+    <tr>
+      <td>Synthetic Churn</td>
+      <td>XGBoost</td>
+      <td>tabular-22</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.206449</td>
+      <td>tenure_months=22.7, monthly_charges=122.04, support_tickets=9.08, contract_score=-0.73</td>
+    </tr>
+    <tr>
+      <td>CIFAR-10 Subset</td>
+      <td>ResNet18</td>
+      <td>cifar-94</td>
+      <td>dog</td>
+      <td>deer</td>
+      <td>0.985389</td>
+      <td>High-confidence confusion on CIFAR sample index 94</td>
+    </tr>
+    <tr>
+      <td>CIFAR-10 Subset</td>
+      <td>ResNet18</td>
+      <td>cifar-160</td>
+      <td>cat</td>
+      <td>frog</td>
+      <td>0.977935</td>
+      <td>High-confidence confusion on CIFAR sample index 160</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+</body>
+</html>
