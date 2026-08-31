@@ -1,5 +1,7 @@
 # Edge AI Benchmark Suite for Accuracy-Efficiency Trade-offs
 
+[![CI](https://github.com/Ikteder/edge-ai-benchmark-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/Ikteder/edge-ai-benchmark-suite/actions/workflows/ci.yml)
+
 ![Benchmark Banner](docs/graphics/benchmark_banner.png)
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -168,3 +170,14 @@ docker run --rm edge-ai-benchmark-suite
 
 **Edge AI Benchmark Suite for Accuracy-Efficiency Trade-offs**  
 Built a systems-style benchmark harness that compares classical ML, pretrained vision backbones, and a lightweight transformer encoder across accuracy, latency, throughput, memory, model size, parameter count, and energy proxy, then exports Pareto plots, confusion matrices, failure analysis, and paper-style reports.
+
+## Limitations
+
+- Timing, memory, and energy-proxy values are environment-specific and must be remeasured on a target device.
+- The energy value is a proxy, not direct power instrumentation.
+- Included workloads are compact demonstrations and do not cover every mobile or edge runtime.
+- Model and dataset licenses remain separate from the source-code license.
+
+## License
+
+Released under the [MIT License](LICENSE).
